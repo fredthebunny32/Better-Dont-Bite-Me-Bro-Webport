@@ -1,3 +1,8 @@
+
 volumes:
   - name: data
     mount: /public/things_i_want_to_persist
+kind: wasmer.io/App.v0
+name: jcbhmr-hello-world-rust-wasmer-app
+package: jcbhmr/hello-world-rust-wasmer-app@1.0.3
+app_id: da_LKN4IZtyUVyR
